@@ -1,3 +1,4 @@
 from django.shortcuts import render
-
-# Create your views here.
+def hola_isabella(request):
+    # render busca el archivo HTML y lo envía al navegador
+    return render(request, 'agricultor/dashboard.html')

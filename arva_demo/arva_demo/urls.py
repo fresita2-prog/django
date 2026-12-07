@@ -16,7 +16,14 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from django.urls import path
+from agricultor.views import hola_isabella
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+]
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('hola/', hola_isabella),
 ]

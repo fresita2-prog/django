@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'agricultor',  # ⚠️ ¡AGREGA ESTA LÍNEA! (El nombre de tu app)
 ]
 
 MIDDLEWARE = [
